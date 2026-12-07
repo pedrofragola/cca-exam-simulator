@@ -1,0 +1,60 @@
+name: New question
+description: Suggest a practice question. No code needed.
+title: "New question: "
+labels: ["new question"]
+body:
+  - type: dropdown
+    id: section
+    attributes:
+      label: Exam domain
+      options:
+        - Architecture
+        - Network Policy
+        - Service Mesh
+        - Installation and Configuration
+        - Network Observability
+        - Cluster Mesh
+        - eBPF
+        - BGP and External Networking
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: YAML or commands are fine; wrap them in ``` fences.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options
+      description: One per line, 2 to 6 options.
+      placeholder: |
+        A) ...
+        B) ...
+        C) ...
+        D) ...
+    validations:
+      required: true
+  - type: input
+    id: answer
+    attributes:
+      label: Correct answer
+      placeholder: "C"
+    validations:
+      required: true
+  - type: textarea
+    id: explanation
+    attributes:
+      label: Explanation
+      description: Why it's right, ideally with a link to the Cilium docs.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Confirm
+      options:
+        - label: I wrote this question myself or have permission to share it, and it is not from the real CCA exam.
+          required: true

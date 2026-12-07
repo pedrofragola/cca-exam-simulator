@@ -1,0 +1,26 @@
+name: Fix a question
+description: Report a wrong answer, typo or outdated question.
+title: "Fix: "
+labels: ["fix"]
+body:
+  - type: input
+    id: exam
+    attributes:
+      label: Exam
+      placeholder: "The Jedi Archives"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Which question
+      description: Paste the question text.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What's wrong and the fix
+      description: Include a link to the Cilium docs that backs it.
+    validations:
+      required: true
