@@ -1,10 +1,10 @@
-// Padawan Trials. Questions from https://gitlab.com/cncf-exams/certified-cillium-associate-cca
+// A New Hope. Questions from https://gitlab.com/cncf-exams/certified-cillium-associate-cca
 // See CONTRIBUTING.md for the format.
 CCA.addExam({
-  "id": "padawan-trials",
-  "title": "Padawan Trials",
-  "description": "Your first steps on the path. Covers every CCA domain, section by section.",
-  "icon": "🌱",
+  "id": "a-new-hope",
+  "title": "A New Hope",
+  "description": "Where every journey starts. Covers every CCA domain, section by section.",
+  "icon": "icons/a-new-hope.svg",
   "source": {
     "name": "cncf-exams / certified-cillium-associate-cca (GitLab)",
     "url": "https://gitlab.com/cncf-exams/certified-cillium-associate-cca"

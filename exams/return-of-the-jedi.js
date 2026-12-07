@@ -1,11 +1,11 @@
-// The Jedi Archives: original questions written for this project, organized by the
+// Return of the Jedi: original questions written for this project, organized by the
 // domains and weights of the Isovalent CCA Study Guide (https://github.com/isovalent/CCA-Study-Guide).
 // See CONTRIBUTING.md for the format.
 CCA.addExam({
-  "id": "jedi-archives",
-  "title": "The Jedi Archives",
-  "description": "60 original questions written from the Isovalent CCA study guide, weighted like the real exam.",
-  "icon": "📜",
+  "id": "return-of-the-jedi",
+  "title": "Return of the Jedi",
+  "description": "The final test: 60 original questions, weighted by domain like the real exam.",
+  "icon": "icons/return-of-the-jedi.svg",
   "source": {
     "name": "Original questions, following the Isovalent CCA Study Guide topics",
     "url": "https://github.com/isovalent/CCA-Study-Guide"

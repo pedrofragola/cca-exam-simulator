@@ -6,11 +6,11 @@ const MINUTES_PER_QUESTION = 1.5; // the real CCA: 60 questions in 90 minutes
 const LETTERS = "ABCDEF";
 
 // Every question from every exam, shuffled. Built from the loaded exams.
-const HOLOCRON = {
-  id: "holocron",
-  title: "The Holocron",
-  description: "Every question from every exam, shuffled. The ultimate archive.",
-  icon: "💠",
+const ALL_EXAMS = {
+  id: "order-66",
+  title: "Order 66",
+  description: "Every question from every exam, shuffled. No mercy.",
+  icon: "icons/order-66.svg",
   virtual: true,
 };
 
@@ -61,6 +61,14 @@ function md(text) {
   }).filter(Boolean).join("");
 }
 
+// An exam icon is an emoji or the path of a small image, such as icons/a-new-hope.svg.
+function icon(exam, cls) {
+  const value = exam.icon || "🛰️";
+  return /\.(svg|png|webp|jpe?g)$/i.test(value)
+    ? `<img class="${cls}" src="${esc(value)}" alt="">`
+    : `<span class="${cls}">${esc(value)}</span>`;
+}
+
 function shuffle(list) {
   const a = list.slice();
   for (let i = a.length - 1; i > 0; i--) {
@@ -100,7 +108,7 @@ function start() {
 function renderHome() {
   stopTimer();
   const total = CCA.exams.reduce((n, e) => n + e.questions.length, 0);
-  const cards = [...CCA.exams, HOLOCRON].map((exam) => {
+  const cards = [...CCA.exams, ALL_EXAMS].map((exam) => {
     const qs = questionsOf(exam);
     const secs = sections(qs).length;
     const score = best.get(exam.id);
@@ -108,8 +116,8 @@ function renderHome() {
       ? `<span class="muted">${CCA.exams.length} exams combined</span>`
       : `<a href="${esc(exam.source.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Source: ${esc(exam.source.name)}</a>`;
     return `
-      <button class="card exam-card${exam.virtual ? " holocron" : ""}" data-id="${esc(exam.id)}">
-        <span class="icon">${esc(exam.icon || "🛰️")}</span>
+      <button class="card exam-card${exam.virtual ? " all-exams" : ""}" data-id="${esc(exam.id)}">
+        ${icon(exam, "icon")}
         <span class="title">${esc(exam.title)}</span>
         <span class="desc">${esc(exam.description)}</span>
         <span class="meta">${qs.length} questions${secs > 1 ? ` · ${secs} sections` : ""}${
@@ -162,7 +170,7 @@ function footer() {
 /* ---------- setup ---------- */
 
 function findExam(id) {
-  return id === HOLOCRON.id ? HOLOCRON : CCA.exams.find((e) => e.id === id);
+  return id === ALL_EXAMS.id ? ALL_EXAMS : CCA.exams.find((e) => e.id === id);
 }
 
 function renderSetup(id) {
@@ -176,7 +184,7 @@ function renderSetup(id) {
       <button class="link back">← All exams</button>
       <div class="card setup">
         <div class="setup-head">
-          <span class="icon big">${esc(exam.icon || "🛰️")}</span>
+          ${icon(exam, "icon big")}
           <div><h2>${esc(exam.title)}</h2><p class="muted">${esc(exam.description)}</p></div>
         </div>
 
@@ -300,7 +308,7 @@ function renderQuestion() {
     <div class="topbar">
       <div class="wrap topbar-inner">
         <button class="link" id="quit">✕ Quit</button>
-        <span class="topbar-title">${esc(exam.icon || "")} ${esc(exam.title)}</span>
+        <span class="topbar-title">${icon(exam, "icon small")} ${esc(exam.title)}</span>
         ${status}
       </div>
       <div class="progress"><span style="width:${(100 * answered) / questions.length}%"></span></div>
@@ -389,7 +397,7 @@ function finish() {
   app().innerHTML = `
     <main class="wrap narrow">
       <div class="card results ${passed ? "pass" : "fail"}">
-        <p class="eyebrow">${esc(exam.icon || "")} ${esc(exam.title)}</p>
+        <p class="eyebrow">${icon(exam, "icon small")} ${esc(exam.title)}</p>
         <div class="score-big">${pct}%</div>
         <h2>${passed ? "The Force is strong with you." : "Do or do not. Train some more."}</h2>
         <p class="muted">${right} of ${questions.length} correct · ${passed ? "Pass" : "Below"} the ${PASS_MARK}% mark · ${fmtTime(quiz.result.took)} taken</p>

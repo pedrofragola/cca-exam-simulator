@@ -112,12 +112,15 @@ button.link:hover { color: var(--gold); }
 }
 .exam-card:hover { transform: translateY(-3px); border-color: var(--gold) !important; box-shadow: 0 10px 30px #ffe81f1a; }
 .exam-card .icon { font-size: 34px; }
+img.icon { display: block; width: 48px; height: 48px; border-radius: 12px; box-shadow: 0 4px 14px #0008; }
+img.icon.big { width: 64px; height: 64px; border-radius: 16px; }
+img.icon.small { display: inline-block; width: 22px; height: 22px; border-radius: 6px; vertical-align: -5px; box-shadow: none; }
 .exam-card .title { font-size: 20px; font-weight: 700; color: var(--gold); }
 .exam-card .desc { color: var(--muted); font-size: 14px; flex: 1; }
 .exam-card .meta { font-size: 13px; }
 .exam-card .best { color: var(--good); font-weight: 600; }
 .exam-card .src { font-size: 12px; }
-.exam-card.holocron { background: linear-gradient(140deg, #1a2a4a, #2a1a40); border-color: #4cc9f055; }
+.exam-card.all-exams { background: linear-gradient(140deg, #1a2a4a, #2a1a40); border-color: #4cc9f055; }
 
 .about h2 { margin-top: 0; font-size: 18px; }
 .about ul { margin: 0; padding-left: 20px; color: var(--muted); }

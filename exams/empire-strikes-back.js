@@ -1,10 +1,10 @@
-// Jedi Knight Trials. Questions from https://gitlab.com/cncf-exams/certified-cillium-associate-cca
+// The Empire Strikes Back. Questions from https://gitlab.com/cncf-exams/certified-cillium-associate-cca
 // See CONTRIBUTING.md for the format.
 CCA.addExam({
-  "id": "jedi-knight-trials",
-  "title": "Jedi Knight Trials",
-  "description": "Harder, YAML-heavy questions on policies, service mesh and Gateway API.",
-  "icon": "⚔️",
+  "id": "empire-strikes-back",
+  "title": "The Empire Strikes Back",
+  "description": "The tough middle chapter: YAML-heavy questions on policies, service mesh and Gateway API.",
+  "icon": "icons/empire-strikes-back.svg",
   "source": {
     "name": "cncf-exams / certified-cillium-associate-cca (GitLab)",
     "url": "https://gitlab.com/cncf-exams/certified-cillium-associate-cca"

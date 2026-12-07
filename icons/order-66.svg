@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="A red glowing emblem with the number 66">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+    <clipPath id="c"><rect width="64" height="64" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="64" height="64" fill="#160709"/>
+    <circle cx="32" cy="32" r="21" fill="none" stroke="#ff2d3d" stroke-width="4" filter="url(#glow)"/>
+    <circle cx="32" cy="32" r="21" fill="none" stroke="#ff6b77" stroke-width="2"/>
+    <g stroke="#ff6b77" stroke-width="2" stroke-linecap="round">
+      <line x1="32" y1="5" x2="32" y2="10"/><line x1="32" y1="54" x2="32" y2="59"/>
+      <line x1="5" y1="32" x2="10" y2="32"/><line x1="54" y1="32" x2="59" y2="32"/>
+    </g>
+    <text x="32" y="40" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="22" fill="#ffe4e6">66</text>
+  </g>
+</svg>

@@ -43,6 +43,7 @@ for (const file of files) {
   ids.add(e.id);
   if (!e.title) err(`"title" is required`);
   if (!e.description) err(`"description" is required`);
+  if (/\.(svg|png|webp|jpe?g)$/i.test(e.icon || "") && !fs.existsSync(path.join(dir, "..", e.icon))) err(`icon file "${e.icon}" does not exist`);
   if (!e.source || !e.source.name || !/^https?:\/\//.test(e.source.url || "")) err(`"source" needs a "name" and an http(s) "url"`);
   if (!Array.isArray(e.questions) || !e.questions.length) { err(`"questions" must be a non-empty list`); continue; }
 

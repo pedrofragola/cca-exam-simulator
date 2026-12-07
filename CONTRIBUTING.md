@@ -10,7 +10,7 @@ Thanks for helping other people pass the CCA. You don't need to know JavaScript:
 
 You can do this entirely on github.com:
 
-1. Open the exam file in [`exams/`](exams/), for example `jedi-archives.js`, and click the pencil icon.
+1. Open the exam file in [`exams/`](exams/), for example `return-of-the-jedi.js`, and click the pencil icon.
 2. Copy an existing question block, from `{` to `},`, and paste it after the last question.
 3. Change the text, the options and the `answer` letter. Keep the commas between blocks.
 4. Click **Commit changes** and choose **Create a new branch and start a pull request**.
@@ -28,9 +28,9 @@ The automatic check on the pull request tells you if something is off.
 4. **List it** in [`exams/index.js`](exams/index.js):
    ```js
    CCA.loadExams([
-     "padawan-trials.js",
-     "jedi-knight-trials.js",
-     "jedi-archives.js",
+     "a-new-hope.js",
+     "empire-strikes-back.js",
+     "return-of-the-jedi.js",
      "hoth-survival.js",
    ]);
    ```

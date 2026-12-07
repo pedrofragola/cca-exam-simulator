@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Twin suns setting over a desert">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b1b4a"/><stop offset=".55" stop-color="#d9673a"/><stop offset="1" stop-color="#f6b65a"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+    <clipPath id="c"><rect width="64" height="64" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="64" height="64" fill="url(#sky)"/>
+    <circle cx="25" cy="33" r="9" fill="#fff3c4" opacity=".6" filter="url(#glow)"/>
+    <circle cx="25" cy="33" r="6.5" fill="#fff6d6"/>
+    <circle cx="40" cy="38" r="6" fill="#ffd27a" opacity=".6" filter="url(#glow)"/>
+    <circle cx="40" cy="38" r="4.5" fill="#ffdc8f"/>
+    <path d="M0 44 Q16 38 32 44 T64 42 V64 H0Z" fill="#c4823b"/>
+    <path d="M0 52 Q22 45 42 52 T64 49 V64 H0Z" fill="#94592a"/>
+  </g>
+</svg>

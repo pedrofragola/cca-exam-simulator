@@ -3,9 +3,10 @@
 CCA.addExam({
   // Lowercase letters, numbers and dashes. Must match the file name.
   "id": "your-exam-id",
-  // A name in the same spirit as the others, e.g. "Hoth Survival" or "Trench Run".
+  // A name in the same spirit as the others, e.g. "Rogue One" or "The Kessel Run".
   "title": "Your Exam Name",
   "description": "One sentence about what this exam focuses on.",
+  // An emoji, or a small square image in icons/, e.g. "icons/your-exam-id.svg".
   "icon": "🛸",
   // Where the questions come from. Required, so the original authors get credit.
   "source": {

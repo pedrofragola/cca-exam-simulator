@@ -20,10 +20,10 @@ Aim for 75% or more before you book the real exam.
 
 | Exam | Questions | What it's like | Source |
 |---|---|---|---|
-| 🌱 **Padawan Trials** | 52 | Your first steps. Every CCA domain, section by section. | [cncf-exams/certified-cillium-associate-cca](https://gitlab.com/cncf-exams/certified-cillium-associate-cca) |
-| ⚔️ **Jedi Knight Trials** | 50 | Harder, YAML-heavy questions on policy, service mesh and Gateway API. | [cncf-exams/certified-cillium-associate-cca](https://gitlab.com/cncf-exams/certified-cillium-associate-cca) |
-| 📜 **The Jedi Archives** | 60 | Original questions, weighted by domain like the real exam: concepts, YAML and CLI scenarios. | Written for this project from the [Isovalent CCA Study Guide](https://github.com/isovalent/CCA-Study-Guide) topics |
-| 💠 **The Holocron** | all | Every question from every exam, shuffled. | all of the above |
+| <img src="icons/a-new-hope.svg" width="20"> **A New Hope** | 52 | Where every journey starts. Every CCA domain, section by section. | [cncf-exams/certified-cillium-associate-cca](https://gitlab.com/cncf-exams/certified-cillium-associate-cca) |
+| <img src="icons/empire-strikes-back.svg" width="20"> **The Empire Strikes Back** | 50 | The tough middle chapter: YAML-heavy questions on policy, service mesh and Gateway API. | [cncf-exams/certified-cillium-associate-cca](https://gitlab.com/cncf-exams/certified-cillium-associate-cca) |
+| <img src="icons/return-of-the-jedi.svg" width="20"> **Return of the Jedi** | 60 | The final test: original questions, weighted by domain like the real exam: concepts, YAML and CLI scenarios. | Written for this project from the [Isovalent CCA Study Guide](https://github.com/isovalent/CCA-Study-Guide) topics |
+| <img src="icons/order-66.svg" width="20"> **Order 66** | all | Every question from every exam, shuffled. No mercy. | all of the above |
 
 ## Features
 
@@ -69,8 +69,8 @@ The CCA is an online, proctored, multiple-choice exam from the Linux Foundation 
 
 ## Credits
 
-- **Padawan Trials** and **Jedi Knight Trials**: questions from the community study repo [gitlab.com/cncf-exams/certified-cillium-associate-cca](https://gitlab.com/cncf-exams/certified-cillium-associate-cca). Thank you to its author.
-- **The Jedi Archives**: original questions written for this project. The domains, weights and topics follow the [Isovalent CCA Study Guide](https://github.com/isovalent/CCA-Study-Guide) (CC BY-NC 4.0), and each explanation links to the Cilium documentation it is based on.
+- **A New Hope** and **The Empire Strikes Back**: questions from the community study repo [gitlab.com/cncf-exams/certified-cillium-associate-cca](https://gitlab.com/cncf-exams/certified-cillium-associate-cca). Thank you to its author.
+- **Return of the Jedi**: original questions written for this project. The domains, weights and topics follow the [Isovalent CCA Study Guide](https://github.com/isovalent/CCA-Study-Guide) (CC BY-NC 4.0), and each explanation links to the Cilium documentation it is based on.
 
 If you are the author of any question here and want something changed or removed, please open an issue.
 
@@ -80,4 +80,4 @@ This is a community study aid. It is not affiliated with or endorsed by the Linu
 
 ## License
 
-The simulator code is [MIT](LICENSE). The Jedi Archives questions are MIT too. The Padawan and Jedi Knight Trials questions belong to their original author (see Credits).
+The simulator code is [MIT](LICENSE). The Return of the Jedi questions are MIT too. The A New Hope and The Empire Strikes Back questions belong to their original author (see Credits).
